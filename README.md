@@ -74,7 +74,7 @@ HTML- последовательности, например, можно исп�
 * Теория и синтаксис PHP (учебник): https://fkn.ktu10.com/?q=node/11117 - на эти темы можно ссылатсья из практических уроков и других заметок по PHP
 * Репозиторий `../web-zoo` - тут планируются учебные сервисы и приложения (php-уроки из него переехали в `../php-practice-exercises`, см. [docs/php-practice-exercises.md](docs/php-practice-exercises.md))
 * О работе с Makefile-ом: https://fkn.ktu10.com/?q=node/11423 — репозиторий с примерами: `../makefile-lessons`
-* Наши уроки по Bash основы работы с командной строкой https://fkn.ktu10.com/?q=node/16037
+* Наши уроки по Bash основы работы с командной строкой https://fkn.ktu10.com/?q=node/16037 а вот заметки по нему же: https://fkn.ktu10.com/?q=node/10272
 * Раздел по Docker-у: https://fkn.ktu10.com/?q=node/10406 — репозиторий с уроками локально лежит  в `../docker-lessons`, на гитхабе https://github.com/it-for-free/docker-lessons
 * Справочник по Linux-у, тут подшивка по общим момента работы с ОС: https://fkn.ktu10.com/?q=node/5645
 
