@@ -76,7 +76,7 @@ HTML- последовательности, например, можно исп�
 * О работе с Makefile-ом: https://fkn.ktu10.com/?q=node/11423 — репозиторий с примерами: `../makefile-lessons`
 * Наши уроки по Bash основы работы с командной строкой https://fkn.ktu10.com/?q=node/16037
 * Раздел по Docker-у: https://fkn.ktu10.com/?q=node/10406 — репозиторий с уроками локально лежит  в `../docker-lessons`, на гитхабе https://github.com/it-for-free/docker-lessons
-
+* Справочник по Linux-у, тут подшивка по общим момента работы с ОС: https://fkn.ktu10.com/?q=node/5645
 
 ### Другие списки/страницы/Разделы
 
